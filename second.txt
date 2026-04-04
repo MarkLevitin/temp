@@ -1,2 +1,3 @@
+Insert first line
 This it the second
 Yet another line
